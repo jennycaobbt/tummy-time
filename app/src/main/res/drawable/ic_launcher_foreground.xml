@@ -1,0 +1,42 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- baby head -->
+    <path
+        android:pathData="M54,40 m-22,0 a22,22 0 1,0 44,0 a22,22 0 1,0 -44,0"
+        android:fillColor="#FFE0B5" />
+    <!-- left cheek -->
+    <path
+        android:pathData="M40,46 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0"
+        android:fillColor="#FF9FB3" />
+    <!-- right cheek -->
+    <path
+        android:pathData="M68,46 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0"
+        android:fillColor="#FF9FB3" />
+    <!-- left eye -->
+    <path
+        android:pathData="M44,38 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0"
+        android:fillColor="#5A4B57" />
+    <!-- right eye -->
+    <path
+        android:pathData="M64,38 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0"
+        android:fillColor="#5A4B57" />
+    <!-- smile -->
+    <path
+        android:pathData="M50,46 Q54,50 58,46"
+        android:strokeColor="#5A4B57"
+        android:strokeWidth="2"
+        android:fillColor="#00000000" />
+    <!-- little tuft of hair -->
+    <path
+        android:pathData="M52,18 Q54,12 56,18"
+        android:strokeColor="#5A4B57"
+        android:strokeWidth="2.5"
+        android:fillColor="#00000000" />
+    <!-- star sparkle -->
+    <path
+        android:pathData="M80,72 L82,76 L86,76 L83,79 L84,83 L80,81 L76,83 L77,79 L74,76 L78,76 Z"
+        android:fillColor="#FFC857" />
+</vector>
